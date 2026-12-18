@@ -1,0 +1,51 @@
+/* English & Bilingual Responsive Typography Scale */
+
+.font-display-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-body-en {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+}
+
+.hero-headline-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.625rem, 5.2vw, 6.125rem);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.section-heading-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.9rem, 3.6vw, 3.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.supporting-heading-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.body-text-en {
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.95rem, 1.1vw, 1.125rem);
+  line-height: 1.72;
+}
+
+.schedule-text {
+  font-size: clamp(0.9rem, 1vw, 1.05rem);
+  line-height: 1.55;
+}
+
+.editorial-quote-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.75rem, 3.2vw, 3rem);
+  line-height: 1.22;
+  font-style: italic;
+  font-weight: 500;
+}

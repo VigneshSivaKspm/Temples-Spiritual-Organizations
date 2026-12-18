@@ -1,0 +1,124 @@
+:root {
+  /* Complete Spiritual Colour System */
+  --color-sacred-maroon: #742D35;
+  --color-deep-kumkum: #431B24;
+  --color-temple-sandstone: #E8D9BC;
+  --color-warm-ivory: #FBF6EA;
+  --color-pure-white: #FFFFFF;
+  --color-antique-copper: #A66C42;
+  --color-temple-brass: #C5A35A;
+  --color-saffron-amber: #E3A43D;
+  --color-accessible-bronze: #81532A;
+  --color-sacred-charcoal: #302620;
+  --color-muted-stone: #71665B;
+  --color-lotus-blush: #F3E1DC;
+  --color-soft-sand: #F0E7D5;
+  --color-natural-border: #DED1BA;
+  --color-temple-green: #485B43;
+  --color-pale-gold: #F7EBC9;
+
+  /* Mandatory Legendary One Developer Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  /* Layout & Spacing */
+  --max-site-width: 1440px;
+  --max-content-width: 1280px;
+  --section-space-desktop: clamp(6rem, 7vw, 8.25rem);
+  --section-space-mobile: clamp(3.5rem, 8vw, 5rem);
+
+  /* Radii */
+  --radius-btn-primary: 7px;
+  --radius-btn-secondary: 6px;
+  --radius-surface: 11px;
+  --radius-image: 14px;
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(197, 163, 90, 0.55);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-warm-ivory);
+  color: var(--color-sacred-charcoal);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-warm-ivory);
+  color: var(--color-sacred-charcoal);
+  font-family: 'Lato', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skip to content accessibility link */
+.skip-to-content {
+  position: absolute;
+  top: -120px;
+  left: 16px;
+  z-index: 1000;
+  background: var(--color-deep-kumkum);
+  color: var(--color-warm-ivory);
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid var(--color-temple-brass);
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* Accessible Focus Indicators */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-temple-brass);
+  outline-offset: 2px;
+}
+
+.site-container {
+  width: 100%;
+  max-width: var(--max-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 4vw, 4.5rem);
+  padding-right: clamp(1rem, 4vw, 4.5rem);
+}
+
+.site-wide-container {
+  width: 100%;
+  max-width: var(--max-site-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 4vw, 4.5rem);
+  padding-right: clamp(1rem, 4vw, 4.5rem);
+}
+
+.section-padding {
+  padding-top: var(--section-space-mobile);
+  padding-bottom: var(--section-space-mobile);
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-top: var(--section-space-desktop);
+    padding-bottom: var(--section-space-desktop);
+  }
+}
+
+/* Scroll offset for sticky header */
+section[id] {
+  scroll-margin-top: 92px;
+}

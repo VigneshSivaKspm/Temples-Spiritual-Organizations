@@ -1,0 +1,114 @@
+﻿[
+    {
+        "Key":  "hero",
+        "File":  "src/assets/hero/south-indian-gopuram.jpg",
+        "Title":  "File:Brihadisvara Temple of Thanjavur 09.jpg",
+        "License":  "CC BY-SA 3.0",
+        "Artist":  "L Ram Vidya Sagar",
+        "Bytes":  219539
+    },
+    {
+        "Key":  "mandapam",
+        "File":  "src/assets/temple-architecture/carved-mandapam.jpg",
+        "Title":  "File:Airavatesvara̠-Temple-Pillared-Mandapam-Darasuram-TamilNadu-India.jpg",
+        "License":  "CC BY 4.0",
+        "Artist":  "N. Vivekananthamoorthy",
+        "Bytes":  249292
+    },
+    {
+        "Key":  "pillars",
+        "File":  "src/assets/temple-architecture/stone-pillars.jpg",
+        "Title":  "File:Carved pillar, Thousand-Pillared Hall, Meenakshi Temple, Madurai (3) (37469458076).jpg",
+        "License":  "CC BY 2.0",
+        "Artist":  "Richard Mortel from Riyadh, Saudi Arabia",
+        "Bytes":  541501
+    },
+    {
+        "Key":  "prakaram",
+        "File":  "src/assets/heritage/temple-corridor.jpg",
+        "Title":  "File:Ramanathaswamy Temple night view.jpg",
+        "License":  "CC BY-SA 4.0",
+        "Artist":  "Shajinss",
+        "Bytes":  590711
+    },
+    {
+        "Key":  "lamp",
+        "File":  "src/assets/pooja/brass-oil-lamp.jpg",
+        "Title":  "File:Brass Nilavilakku Kerala Oil Lamp.jpg",
+        "License":  "CC BY-SA 4.0",
+        "Artist":  "Devilal",
+        "Bytes":  20709
+    },
+    {
+        "Key":  "flowers",
+        "File":  "src/assets/pooja/flower-garland.jpg",
+        "Title":  "File:India - Colours of India - 010 - Flower Market (843953060).jpg",
+        "License":  "CC BY 2.0",
+        "Artist":  "McKay Savage from London, UK",
+        "Bytes":  687472
+    },
+    {
+        "Key":  "diwali",
+        "File":  "src/assets/festivals/deepavali-lamps.jpg",
+        "Title":  "File:Decorative clay lamp during Diwali (November 2018).jpg",
+        "License":  "CC BY-SA 4.0",
+        "Artist":  "IM3847",
+        "Bytes":  172660
+    },
+    {
+        "Key":  "courtyard",
+        "File":  "src/assets/heritage/temple-sunset-architecture.jpg",
+        "Title":  "File:Mamallapuram, Mahabalipuram, Shore Temple, India.jpg",
+        "License":  "CC BY 4.0",
+        "Artist":  "Vyacheslav Argenberg",
+        "Bytes":  384074
+    },
+    {
+        "Key":  "mridangam",
+        "File":  "src/assets/devotional-resources/mridangam-drum.jpg",
+        "Title":  "File:IMG-20221128-WA0009.jpg",
+        "License":  "CC BY-SA 4.0",
+        "Artist":  "Asish Binny",
+        "Bytes":  77869
+    },
+    {
+        "Key":  "annadhanam",
+        "File":  "src/assets/annadhanam/banana-leaf-meal.jpg",
+        "Title":  "File:An Assamese meal served on banana leaf.jpg",
+        "License":  "CC0",
+        "Artist":  "Joli Rumi",
+        "Bytes":  613657
+    },
+    {
+        "Key":  "kolam",
+        "File":  "src/assets/festivals/navaratri-kolu.jpg",
+        "Title":  "File:A Hindu Navratri festival Golu dolls display in a home, South India.jpg",
+        "License":  "CC BY-SA 2.0",
+        "Artist":  "GoDakshin from Bangalore, India",
+        "Bytes":  309314
+    },
+    {
+        "Key":  "sculpture",
+        "File":  "src/assets/insights/stone-carving-detail.jpg",
+        "Title":  "File:\"A depiction of stone carving work on Airavatesvara Temple wall\".JPG",
+        "License":  "CC BY-SA 3.0",
+        "Artist":  "Thamizhpparithi Maari",
+        "Bytes":  701060
+    },
+    {
+        "Key":  "procession",
+        "File":  "src/assets/gallery/temple-chariot.jpg",
+        "Title":  "File:Chariiot.jpg",
+        "License":  "CC BY-SA 4.0",
+        "Artist":  "Harizen20",
+        "Bytes":  111124
+    },
+    {
+        "Key":  "deepam",
+        "File":  "src/assets/festivals/karthigai-deepam.jpg",
+        "Title":  "File:ARUNACHALESWARAR - panoramio.jpg",
+        "License":  "CC BY 3.0",
+        "Artist":  "raguleo",
+        "Bytes":  310144
+    }
+]

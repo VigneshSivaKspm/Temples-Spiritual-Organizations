@@ -1,0 +1,10 @@
+@import './styles/theme.css';
+@import './styles/typography.css';
+@import './styles/tamil.css';
+@import './styles/ornaments.css';
+@import './styles/animations.css';
+@import './styles/components.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

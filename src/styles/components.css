@@ -1,0 +1,117 @@
+/* Shared Component Styles */
+
+.btn-sacred-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-sacred-maroon);
+  color: var(--color-pure-white);
+  font-weight: 600;
+  border-radius: var(--radius-btn-primary);
+  border: 1px solid var(--color-sacred-maroon);
+  transition: background-color 280ms ease, border-color 280ms ease,
+    transform 240ms ease, box-shadow 280ms ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-sacred-primary:hover {
+  background-color: var(--color-deep-kumkum);
+  border-color: var(--color-deep-kumkum);
+  box-shadow: 0 8px 20px -8px rgba(67, 27, 36, 0.45);
+}
+
+.btn-sacred-primary:active {
+  transform: translateY(1px);
+}
+
+.btn-sacred-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  background-color: transparent;
+  color: var(--color-sacred-maroon);
+  font-weight: 600;
+  border-radius: var(--radius-btn-secondary);
+  border: 1px solid var(--color-antique-copper);
+  transition: background-color 280ms ease, border-color 280ms ease,
+    color 280ms ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-sacred-secondary:hover {
+  background-color: rgba(166, 108, 66, 0.1);
+  border-color: var(--color-sacred-maroon);
+}
+
+.btn-pale-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-pale-gold);
+  color: var(--color-deep-kumkum);
+  font-weight: 700;
+  border-radius: var(--radius-btn-primary);
+  border: 1px solid var(--color-temple-brass);
+  transition: background-color 280ms ease, box-shadow 280ms ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-pale-gold:hover {
+  background-color: #f2dfb0;
+  box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.35);
+}
+
+.btn-dark-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  background-color: rgba(251, 246, 234, 0.08);
+  color: var(--color-warm-ivory);
+  font-weight: 600;
+  border-radius: var(--radius-btn-secondary);
+  border: 1px solid rgba(197, 163, 90, 0.65);
+  transition: background-color 280ms ease, border-color 280ms ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-dark-outline:hover {
+  background-color: rgba(251, 246, 234, 0.16);
+  border-color: var(--color-pale-gold);
+}
+
+/* Legendary One Developer Credit */
+.legendary-one-link {
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: #65d6b1; /* Solid fallback */
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 220ms ease, filter 220ms ease;
+}
+
+.legendary-one-link:hover,
+.legendary-one-link:focus-visible {
+  opacity: 0.92;
+  filter: brightness(1.08);
+  text-decoration: underline;
+  text-decoration-color: rgba(101, 214, 177, 0.65);
+  text-underline-offset: 4px;
+}

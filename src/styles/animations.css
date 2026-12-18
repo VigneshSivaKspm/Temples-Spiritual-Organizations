@@ -1,0 +1,113 @@
+/* Peaceful Devotional Motion & Reduced Motion Support */
+
+@keyframes gentleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleImageReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes subtleFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-hero-image {
+  animation: gentleImageReveal 1000ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-title {
+  animation: gentleFadeUp 850ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+.animate-hero-desc {
+  animation: gentleFadeUp 850ms cubic-bezier(0.22, 1, 0.36, 1) 260ms both;
+}
+
+.animate-hero-cta {
+  animation: gentleFadeUp 850ms cubic-bezier(0.22, 1, 0.36, 1) 400ms both;
+}
+
+.animate-hero-ornament {
+  animation: subtleFade 950ms ease-out 220ms both;
+}
+
+/* Gentle architectural image hover scaling */
+.temple-image-zoom {
+  transition: transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .temple-image-zoom,
+.temple-image-zoom:hover {
+  transform: scale(1.035);
+}
+
+/* Refined navigation underline */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--color-sacred-maroon);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 320ms ease;
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline[data-active='true']::after {
+  transform: scaleX(1);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-hero-image,
+  .animate-hero-title,
+  .animate-hero-desc,
+  .animate-hero-cta,
+  .animate-hero-ornament {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .temple-image-zoom,
+  .nav-link-underline::after {
+    transition: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
